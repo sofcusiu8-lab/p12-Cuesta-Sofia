@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Diario de Invierno y Navidad</title>
+    <link>https://usuario.github.io/p12-apellido-nombre/</link>
+    <description>Blog de vacaciones con reseñas, planes y novedades.</description>
+    <language>es-es</language>
+    <lastBuildDate>Sat, 20 Dec 2026 10:00:00 +0100</lastBuildDate>
+    <atom:link href="https://usuario.github.io/p12-apellido-nombre/rss.xml" rel="self" type="application/rss+xml"/>
+
+    <item>
+      <title>Segunda entrada: luces y paseos de diciembre</title>
+      <link>https://usuario.github.io/p12-apellido-nombre/entradas/2026-12-20-segunda-entrada.html</link>
+      <guid isPermaLink="true">https://usuario.github.io/p12-apellido-nombre/entradas/2026-12-20-segunda-entrada.html</guid>
+      <pubDate>Sun, 20 Dec 2026 10:00:00 +0100</pubDate>
+      <description><![CDATA[<p>Segunda entrada con imagen de URL absoluta.</p><p><img src="https://usuario.github.io/p12-apellido-nombre/img/portada.jpg" alt="Decoración navideña"></p>]]></description>
+    </item>
+
+    <item>
+      <title>Primera entrada: arrancan las vacaciones</title>
+      <link>https://usuario.github.io/p12-apellido-nombre/entradas/2026-12-18-primera-entrada.html</link>
+      <guid isPermaLink="true">https://usuario.github.io/p12-apellido-nombre/entradas/2026-12-18-primera-entrada.html</guid>
+      <pubDate>Fri, 18 Dec 2026 16:00:00 +0100</pubDate>
+      <description><![CDATA[<p>Primera entrada publicada al inicio de las vacaciones.</p>]]></description>
+    </item>
+  </channel>
+</rss>
